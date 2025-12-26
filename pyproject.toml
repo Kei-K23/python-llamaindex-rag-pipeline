@@ -1,0 +1,13 @@
+[project]
+name = "python-llamaindex-rag-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.4.0",
+    "llama-index>=0.14.10",
+    "llama-index-embeddings-huggingface>=0.6.1",
+    "llama-index-llms-ollama>=0.9.1",
+    "llama-index-vector-stores-chroma>=0.5.3",
+]
