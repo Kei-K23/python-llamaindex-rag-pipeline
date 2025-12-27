@@ -1,6 +1,6 @@
 import asyncio
 from src.moderation_checker.moderate import moderate, sanitize
-from src.rag import get_or_create_index, query_engine_builder
+from src.rag_pipeline.rag import get_or_create_index, query_engine_builder
 
 
 async def main():
